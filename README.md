@@ -126,13 +126,7 @@ The signup test with `"role": "admin"` was also checked. The response created th
 
 ![Security Test registration](screenshots/03-user-registration-security-test.png)
 
-![Duplicate email validation](screenshots/04-duplicate-email-validation.png)
 
-![Invalid email validation](screenshots/05-invalid-email-validation.png)
-
-![Short password validation](screenshots/06-short-password-validation.png)
-
-![Admin role protection during signup](screenshots/07-admin-role-protection-at-signup.png)
 
 ### B. Login and authentication
 
@@ -168,9 +162,7 @@ I tested the admin endpoint with a normal user's token first. The API denied acc
 
 For the admin test, I changed Ankit's role to `admin` in my local MongoDB database and logged in again to get a token containing the updated role. The admin endpoint then returned the registered users.
 
-![Normal user denied from admin API](screenshots/16-admin-access-denied.png)
 
-![Admin users list](screenshots/17-admin-users-list.png)
 
 ### E. Real-time chat using Socket.IO
 
@@ -178,9 +170,7 @@ I opened the chat page in two separate browser windows. I connected as Ankit in 
 
 The screenshots show the chat working in both browser windows. The JWT input has been hidden in these screenshots.
 
-![Real-time chat in first browser](screenshots/18-realtime-chat.png)
 
-![Real-time chat in second browser](screenshots/19-realtime-chat-second-window.png)
 
 ### F. EventEmitter logs
 
@@ -214,5 +204,5 @@ I tested the main features using Postman and tested the chat using two different
 **Project:** Secure Connect and Communication Platform  
 **Subject:** Web Development III  
 **Assignment:** Lab 4  
-**Student:** Ankit Kumar Pandey  
+**Student:** Ankit Kumar Pandey
 **University:** K.R. Mangalam University
